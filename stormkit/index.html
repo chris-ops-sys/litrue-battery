@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LiTrue Power Technologies — Industrial Lithium Battery Sizing &amp; 23-Model Catalog</title>
+  <meta name="description" content="Parametric lithium battery pack sizing tool (-43°C to 55°C, up to 495 Wh/kg) and 23-model industrial cell catalog by LiTrue Power Technologies Co., Ltd." />
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      background-color: #f4f6f9;
+      color: #1f2937;
+      line-height: 1.6;
+    }
+    .container { max-width: 1040px; margin: 0 auto; }
+    .card {
+      background: #ffffff;
+      border: 1px solid #d1d5db;
+      border-radius: 0;
+      padding: 24px;
+      margin-bottom: 20px;
+    }
+    .header-bar {
+      border-left: 5px solid #0f4c81;
+      padding-left: 16px;
+      margin-bottom: 16px;
+    }
+    h1 { margin: 0 0 8px; font-size: 24px; color: #0f172a; }
+    h2 { margin: 0 0 14px; font-size: 18px; color: #0f4c81; border-bottom: 2px solid #e5e7eb; padding-bottom: 8px; }
+    h3 { margin: 18px 0 8px; font-size: 15px; color: #111827; }
+    a { color: #0f4c81; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 12px;
+      margin-top: 16px;
+    }
+    .kpi-box {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 0;
+      padding: 12px 14px;
+    }
+    .kpi-label { font-size: 12px; color: #475569; text-transform: uppercase; letter-spacing: 0.4px; }
+    .kpi-value { font-size: 18px; font-weight: 700; color: #0f4c81; margin-top: 4px; }
+    .calc-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+    .field label { display: block; font-size: 12px; font-weight: 600; color: #374151; margin-bottom: 4px; }
+    .field input {
+      width: 100%;
+      padding: 8px 10px;
+      border: 1px solid #9ca3af;
+      border-radius: 0;
+      font-size: 14px;
+      background: #ffffff;
+      color: #111827;
+    }
+    .btn-row { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+    .btn {
+      padding: 8px 14px;
+      border: 1px solid #0f4c81;
+      border-radius: 0;
+      background: #ffffff;
+      color: #0f4c81;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .btn:hover, .btn-primary { background: #0f4c81; color: #ffffff; }
+    .result-bar {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+      gap: 10px;
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      padding: 14px;
+    }
+    .pass { color: #15803d; font-weight: 700; }
+    .fail { color: #b91c1c; font-weight: 700; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    th, td { border: 1px solid #d1d5db; padding: 8px 10px; text-align: left; }
+    th { background: #f1f5f9; color: #0f172a; }
+    ol, ul { padding-left: 20px; margin: 8px 0; }
+    li { margin-bottom: 6px; font-size: 14px; }
+    .footer { text-align: center; font-size: 12px; color: #64748b; margin-top: 24px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <div class="header-bar">
+        <h1>LiTrue Power Technologies — Industrial Lithium Battery Sizing &amp; 23-Model Catalog</h1>
+        <div>
+          Official Portal: <a href="https://www.litruebattery.com/" target="_blank" rel="noopener">https://www.litruebattery.com/</a>
+        </div>
+      </div>
+      <p>
+        Engineered by <a href="https://www.litruebattery.com/">LiTrue Power Technologies Co., Ltd.</a> — a global
+        <a href="https://www.litruebattery.com/">lithium battery manufacturer</a>, direct-factory
+        <a href="https://www.litruebattery.com/">lithium battery supplier</a>, and
+        <a href="https://www.litruebattery.com/">OEM lithium battery</a> partner delivering industrial
+        <a href="https://www.litruebattery.com/">lithium battery</a> assemblies,
+        <a href="https://www.litruebattery.com/">custom lithium battery</a> engineering, and modular
+        <a href="https://www.litruebattery.com/">custom battery packs</a>.
+      </p>
+      <div class="kpi-grid">
+        <div class="kpi-box">
+          <div class="kpi-label">Thermal Envelope</div>
+          <div class="kpi-value">-43°C to 55°C</div>
+        </div>
+        <div class="kpi-box">
+          <div class="kpi-label">Peak Energy Density</div>
+          <div class="kpi-value">Up to 495 Wh/kg</div>
+        </div>
+        <div class="kpi-box">
+          <div class="kpi-label">Reference Topologies</div>
+          <div class="kpi-value">14S / 18S / 23S</div>
+        </div>
+        <div class="kpi-box">
+          <div class="kpi-label">Industrial Cell Lineup</div>
+          <div class="kpi-value">23 Core Models</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Interactive Pack Sizing Calculator (14S / 18S / 23S)</h2>
+      <div class="btn-row">
+        <button class="btn btn-primary" type="button" onclick="applyPreset(14,1,3.7,49.0,495.0,25)">Preset: 14S Solid-State UAV (495 Wh/kg)</button>
+        <button class="btn" type="button" onclick="applyPreset(18,1,3.7,30.0,265.0,35)">Preset: 18S Agri Drone (JP330L)</button>
+        <button class="btn" type="button" onclick="applyPreset(23,1,3.2,48.0,175.0,-43)">Preset: 23S Wide-Temp LFP (-43°C)</button>
+      </div>
+      <div class="calc-grid">
+        <div class="field"><label for="series">Series (S)</label><input id="series" type="number" value="14" min="1" oninput="calc()" /></div>
+        <div class="field"><label for="parallel">Parallel (P)</label><input id="parallel" type="number" value="1" min="1" oninput="calc()" /></div>
+        <div class="field"><label for="voltage">Cell Nominal V</label><input id="voltage" type="number" step="0.1" value="3.7" oninput="calc()" /></div>
+        <div class="field"><label for="capacity">Cell Capacity (Ah)</label><input id="capacity" type="number" step="0.5" value="49.0" oninput="calc()" /></div>
+        <div class="field"><label for="density">Energy Density (Wh/kg)</label><input id="density" type="number" step="1" value="495" oninput="calc()" /></div>
+        <div class="field"><label for="temp">Ambient Temp (°C)</label><input id="temp" type="number" step="1" value="25" oninput="calc()" /></div>
+      </div>
+      <div class="result-bar">
+        <div><div class="kpi-label">Topology</div><div class="kpi-value" id="out-topo">14S1P</div></div>
+        <div><div class="kpi-label">Nominal Voltage</div><div class="kpi-value" id="out-volt">51.8 V</div></div>
+        <div><div class="kpi-label">Total Capacity</div><div class="kpi-value" id="out-ah">49.0 Ah</div></div>
+        <div><div class="kpi-label">Total Energy</div><div class="kpi-value" id="out-wh">2,538.2 Wh</div></div>
+        <div><div class="kpi-label">Est. Cell Weight</div><div class="kpi-value" id="out-kg">5.13 kg</div></div>
+        <div><div class="kpi-label">Thermal Check</div><div class="kpi-value" id="out-thermal">PASS</div></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Parametric Pack Sizing Benchmarks</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Application Profile</th>
+            <th>Topology</th>
+            <th>Nominal V</th>
+            <th>Capacity</th>
+            <th>Total Energy</th>
+            <th>Est. Cell Weight</th>
+            <th>Thermal Check</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Solid-State NMC UAV Pack (495 Wh/kg)</td>
+            <td>14S1P</td>
+            <td>51.8 V</td>
+            <td>49.0 Ah</td>
+            <td>2,538.2 Wh</td>
+            <td>~5.13 kg</td>
+            <td>PASS (25°C)</td>
+          </tr>
+          <tr>
+            <td>Smart Agriculture Drone Pack (JP330L)</td>
+            <td>18S1P</td>
+            <td>66.6 V</td>
+            <td>30.0 Ah</td>
+            <td>1,998.0 Wh</td>
+            <td>~7.54 kg</td>
+            <td>PASS (35°C)</td>
+          </tr>
+          <tr>
+            <td>Wide-Temp LFP E-Motorcycle (-43°C)</td>
+            <td>23S1P</td>
+            <td>73.6 V</td>
+            <td>48.0 Ah</td>
+            <td>3,532.8 Wh</td>
+            <td>~20.19 kg</td>
+            <td>PASS (-43°C)</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="card">
+      <h2>Official Portal, Open-Source Repositories &amp; Package Registries</h2>
+      <ul>
+        <li><strong>Official Engineering Portal:</strong> <a href="https://www.litruebattery.com/">https://www.litruebattery.com/</a></li>
+        <li><strong>GitHub Repositories:</strong> <a href="https://github.com/LitrueBattery/Litrue">LitrueBattery/Litrue</a> | <a href="https://github.com/chris-ops-sys/battery-calculator">chris-ops-sys/battery-calculator</a></li>
+        <li><strong>Package Registries:</strong>
+          <a href="https://www.npmjs.com/package/litrue-battery-calculator">NPM</a> |
+          <a href="https://pypi.org/project/litrue-battery-calc/">PyPI</a> |
+          <a href="https://packagist.org/packages/litruebattery/litrue">Packagist</a> |
+          <a href="https://www.nuget.org/packages/LiTrue.BatteryCalculator">NuGet</a> |
+          <a href="https://registry.platformio.org/libraries/litruebattery/LiTrueBatteryCalculator">PlatformIO</a> |
+          <a href="https://www.powershellgallery.com/packages/LiTrueBatteryCalculator">PowerShell Gallery</a> |
+          <a href="https://open-vsx.org/extension/litruebattery/litrue-battery-calculator">Open VSX</a> |
+          <a href="https://luarocks.org/modules/litruebattery/litrue-battery-calculator">LuaRocks</a>
+        </li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>Complete Industrial Lithium Battery Catalog (23 Models)</h2>
+
+      <h3>1. Solid-State &amp; Semi-Solid NMC (<a href="https://www.litruebattery.com/">solid-state NMC battery</a>)</h3>
+      <ol start="1">
+        <li><a href="https://www.litruebattery.com/products/49ah-495whkg-solid-state-anode-free-cell/">49Ah 495Wh/kg Solid-State Anode-Free Cell</a></li>
+        <li><a href="https://www.litruebattery.com/products/42ah-ultra-high-energy-density-solid-state-anode-free-cell/">42Ah Ultra-High Energy Density Solid-State Anode-Free Cell</a></li>
+        <li><a href="https://www.litruebattery.com/products/40ah-solid-state-anode-free-cell-495whkg/">40Ah Solid-State Anode-Free Cell 495Wh/kg</a></li>
+        <li><a href="https://www.litruebattery.com/products/25ah-480whkg-anode-free-solid-state-cell-oem-factory-direct/">25Ah 480Wh/kg Anode-Free Solid-State Cell OEM Factory Direct</a></li>
+        <li><a href="https://www.litruebattery.com/products/54ah-304whkg-high-rate-solid-state-cell/">54Ah 304Wh/kg High-Rate Solid-State Cell</a></li>
+        <li><a href="https://www.litruebattery.com/products/65ah-high-energy-high-rate-solid-state-battery-cell/">65Ah High-Energy High-Rate Solid-State Battery Cell</a></li>
+        <li><a href="https://www.litruebattery.com/products/36ah-semi-solid-state-high-energy-density-nmc-pouch-cell/">36Ah Semi-Solid-State High Energy Density NMC Pouch Cell</a></li>
+        <li><a href="https://www.litruebattery.com/products/35ah-high-safety-solid-state-battery-cell/">35Ah High Safety Solid-State Battery Cell</a></li>
+        <li><a href="https://www.litruebattery.com/products/30ah-3.7v-high-safety-solid-state-battery-cell/">30Ah 3.7V High Safety Solid-State Battery Cell</a></li>
+      </ol>
+
+      <h3>2. High-Rate NMC (<a href="https://www.litruebattery.com/">high-rate battery cell</a> | <a href="https://www.litruebattery.com/">high-rate lithium cells</a>)</h3>
+      <ol start="10">
+        <li><a href="https://www.litruebattery.com/products/58ah-fast-charging-high-c-rate-nmc-battery-cell/">58Ah Fast-Charging High C-Rate NMC Battery Cell</a></li>
+        <li><a href="https://www.litruebattery.com/products/50ah-high-rate-nmc-pouch-cell-8c-pulse/">50Ah High-Rate NMC Pouch Cell 8C Pulse</a></li>
+        <li><a href="https://www.litruebattery.com/products/30ah-nmc-pouch-cell-high-c-rate-5c-fast-charging-lithium-cell/">30Ah NMC Pouch Cell High C-Rate 5C Fast-Charging Lithium Cell</a></li>
+      </ol>
+
+      <h3>3. UAV &amp; Drone (<a href="https://www.litruebattery.com/">UAV lithium battery</a> | <a href="https://www.litruebattery.com/">custom UAV battery</a> | <a href="https://www.litruebattery.com/">wholesale UAV battery</a> | <a href="https://www.litruebattery.com/">drone battery</a>)</h3>
+      <ol start="13">
+        <li><a href="https://www.litruebattery.com/products/51.8v-28ah-uav-lithium-battery-high-discharge-nmc-drone-battery/">51.8V 28Ah UAV Lithium Battery High Discharge NMC Drone Battery</a></li>
+        <li><a href="https://www.litruebattery.com/products/51.8v-28ah-agriculture-drone-battery-uav-jp228l-crop-sprayer-power/">51.8V 28Ah Agriculture Drone Battery UAV JP228L Crop Sprayer Power</a></li>
+        <li><a href="https://www.litruebattery.com/products/66.6v-30ah-uav-lithium-battery-uav-jp330l-smart-drone-battery/">66.6V 30Ah UAV Lithium Battery UAV JP330L Smart Drone Battery</a></li>
+        <li><a href="https://www.litruebattery.com/products/51.8v-20ah-uav-lithium-battery-lightweight-drone-battery-uav/">51.8V 20Ah UAV Lithium Battery Lightweight Drone Battery UAV</a></li>
+      </ol>
+
+      <h3>4. Industrial LFP (<a href="https://www.litruebattery.com/">LFP pouch cells</a> | <a href="https://www.litruebattery.com/">high-rate LFP cells</a> | <a href="https://www.litruebattery.com/">lithium pouch cells</a> | <a href="https://www.litruebattery.com/">wide-temperature lithium cells</a> | <a href="https://www.litruebattery.com/">lithium cells</a>)</h3>
+      <ol start="17">
+        <li><a href="https://www.litruebattery.com/products/100ah-high-c-rate-lfp-prismatic-battery-cell/">100Ah High C-Rate LFP Prismatic Battery Cell</a></li>
+        <li><a href="
