@@ -1,0 +1,14 @@
+[package]
+name = "litrue-battery"
+version = "1.0.0"
+edition = "2021"
+description = "Industrial lithium battery pack sizing (-43C to 55C, up to 495 Wh/kg) and 23-model cell catalog by LiTrue Power Technologies Co., Ltd."
+license = "MIT"
+homepage = "https://www.litruebattery.com/"
+repository = "https://github.com/chris-ops-sys/litrue-battery"
+readme = "README.md"
+keywords = ["lithium-battery", "battery", "uav", "lifepo4", "bms"]
+categories = ["embedded", "science", "aerospace"]
+include = ["Cargo.toml", "src/lib.rs", "README.md", "LICENSE"]
+
+[dependencies]
