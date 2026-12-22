@@ -1,0 +1,4 @@
+--markup markdown
+--title "LiTrue Power Technologies — Industrial Lithium Battery Sizing & 23-Model Catalog"
+--readme README.md
+lib/**/*.rb
